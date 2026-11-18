@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-11-11'
+  last_updated: '2026-11-18'
 papers:
   eykCiM8AAAAJ:2osOgNQ5qMEC:
-    citations: 12
+    citations: 13
     title: Explicit temporal-semantic modeling for dense video captioning via context-aware cross-modal interaction
     year: '2026'
   eykCiM8AAAAJ:9yKSN-GCB0IC:
-    citations: 4
+    citations: 5
     title: 'HMR-1: Hierarchical Massage Robot with Vision-Language-Model for Embodied Healthcare'
     year: '2026'
   eykCiM8AAAAJ:IjCSPb-OGe4C:
@@ -34,7 +34,7 @@ papers:
     title: Open-Vocabulary Multi-label Recognition via Cross-Modal Transfer Learning with LLMs
     year: '2026'
   eykCiM8AAAAJ:_FxGoFyzp5QC:
-    citations: 0
+    citations: 2
     title: 'Recursive Self-Improvement in Physical AI: Mechanisms, Evidence, and Evaluation'
     year: '2026'
   eykCiM8AAAAJ:qjMakFHDy7sC:
@@ -42,11 +42,11 @@ papers:
     title: 'Robust detection in complex construction sites: HiPA-DETR with weather-aware and cross-domain generalization'
     year: '2026'
   eykCiM8AAAAJ:u-x6o8ySG0sC:
-    citations: 173
+    citations: 176
     title: 'Multimodal fusion and vision-language models: A survey for robot vision'
     year: '2025'
   eykCiM8AAAAJ:u5HHmVD_uO8C:
-    citations: 4
+    citations: 5
     title: 'DMTrack: Deformable State-Space Modeling for UAV Multi-Object Tracking with Kalman Fusion and Uncertainty-Aware Association'
     year: '2025'
   eykCiM8AAAAJ:zYLM7Y9cAGgC:
